@@ -1,8 +1,9 @@
-![Alt text](HumanCodingapple-Specimen.png)
+![Alt text](HumanCodingapple-Regular-Bold-Specimen.png)
 
 ## 휴먼 코딩애플체 
 직접 쓴 손글씨 + GPT Astra 6.3으로 제작한 실험용 한글 폰트입니다.<br>
-한글 1만 1천자, 알파벳, 숫자, 기본 문장부호 사용가능
+한글 1만 1천자, 알파벳, 숫자, 기본 문장부호 사용가능<br>
+Bold 버전도 있는데 삐죽삐죽하지 않아서 그냥 그럼
 
 ## Download
 우측 Release 페이지에서 ttf, 웹용 woff2 다운로드 가능
